@@ -4,6 +4,7 @@ node_modules/
 # Build output
 dist/
 .vite/
+.netlify/
 
 # Logs & local environment
 *.log
@@ -12,3 +13,4 @@ npm-debug.log*
 .env.*
 .DS_Store
 Thumbs.db
+
