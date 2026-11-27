@@ -5,6 +5,7 @@ node_modules/
 dist/
 .vite/
 .netlify/
+.vercel/
 
 # Logs & local environment
 *.log
