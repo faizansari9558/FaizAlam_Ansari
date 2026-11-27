@@ -11,7 +11,7 @@ export const SITE_META = {
   heroLede:
     'I build dependable web applications around structured data and practical workflows. Currently pursuing an M.Sc. in Computer Science at MIT World Peace University in Pune.',
   email: 'faizansari9558@gmail.com',
-  githubUrl: 'https://github.com/faizalamansari',
+  githubUrl: 'https://github.com/faizansari9558',
   linkedinUrl: 'https://www.linkedin.com/in/faizalam-ansari-817775214/',
   resumeUrl: '/assets/Faiz_Resume.pdf',
   copyright: '© 2026 Faiz Alam Ansari',
