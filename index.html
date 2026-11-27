@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var storedScheme = localStorage.getItem('faiz-color-scheme');
+        if (storedScheme === 'light' || storedScheme === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = storedScheme;
+        }
+      } catch (e) {}
+    </script>
+    <meta
+      name="description"
+      content="Faiz Alam Ansari, an M.Sc. Computer Science student at MIT-WPU in Pune focused on full-stack and backend development. Explore selected projects, technical skills, education, and campus leadership."
+    />
+    <title>Faiz Alam Ansari | Full-Stack &amp; Backend Developer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+

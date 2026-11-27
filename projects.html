@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var storedScheme = localStorage.getItem('faiz-color-scheme');
+        if (storedScheme === 'light' || storedScheme === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = storedScheme;
+        }
+      } catch (e) {}
+    </script>
+    <meta
+      name="description"
+      content="Detailed project case studies by Faiz Alam Ansari: EduPredict, EduVault, and Railway Ticket Booking — covering problem statements, implemented features, individual contributions, and technical stacks."
+    />
+    <title>Project Case Studies | Faiz Alam Ansari</title>
+  </head>
+  <body data-page="projects">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+

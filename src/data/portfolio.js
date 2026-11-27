@@ -1,0 +1,190 @@
+export const SITE_META = {
+  brandMark: 'FA',
+  name: 'Faiz Alam Ansari',
+  firstLine: 'Faiz Alam',
+  lastLine: 'Ansari.',
+  role: 'Junior Software Developer',
+  subRole: 'Full-Stack Development & Backend Development',
+  availability: 'Open to internships & entry-level roles',
+  location: 'Pune, India',
+  universityBadge: 'M.Sc. CS · MIT-WPU',
+  heroLede:
+    'I build dependable web applications around structured data and practical workflows. Currently pursuing an M.Sc. in Computer Science at MIT World Peace University in Pune.',
+  email: 'faizansari9558@gmail.com',
+  githubUrl: 'https://github.com/faizalamansari',
+  linkedinUrl: 'https://www.linkedin.com/in/faizalam-ansari-817775214/',
+  resumeUrl: '/assets/Faiz_Resume.pdf',
+  copyright: '© 2026 Faiz Alam Ansari',
+};
+
+export const PAGE_METADATA = {
+  home: {
+    title: 'Faiz Alam Ansari | Full-Stack & Backend Developer',
+    description:
+      'Faiz Alam Ansari, an M.Sc. Computer Science student at MIT-WPU in Pune focused on full-stack and backend development. Explore selected projects, technical skills, education, and campus leadership.',
+  },
+  projects: {
+    title: 'Project Case Studies | Faiz Alam Ansari',
+    description:
+      'Detailed project case studies by Faiz Alam Ansari: EduPredict, EduVault, and Railway Ticket Booking — covering problem statements, implemented features, individual contributions, and technical stacks.',
+  },
+};
+
+export const PROJECTS = [
+  {
+    id: 'edupredict',
+    featured: true,
+    eyebrow: 'Academic team project · 2026',
+    title: 'EduPredict',
+    subtitle: 'Smart Student Academic & Placement Prediction System',
+    summary:
+      'Brings academic records, student portfolios, faculty document verification, assessment insights, and a placement-readiness prototype into one unified platform.',
+    stack: ['React', 'Node.js', 'Express', 'MySQL', 'Python', 'FastAPI'],
+    image: {
+      src: '/assets/edupredict.webp',
+      srcSet: '/assets/edupredict-640w.webp 640w, /assets/edupredict.webp 1150w',
+      sizes: '(max-width: 768px) 92vw, (max-width: 1200px) 48vw, 560px',
+      width: 1150,
+      height: 548,
+      alt: 'EduPredict public landing page introducing its student academic portals and placement-readiness features',
+      caption: 'EduPredict public landing page from the academic project report',
+    },
+    caseStudy: {
+      problem:
+        'Student academic records, supporting verification documents, portfolio entries, and assessment results are frequently scattered across separate systems, making holistic tracking difficult for students, faculty, and administrators.',
+      features: [
+        'Unified role-based portals tailored for students, faculty reviewers, and administrators.',
+        'Secure student registration and login workflows using college/university email or User ID verification.',
+        'Centralized academic records, student portfolio submissions, faculty document review queues, assessment records, and analytical summaries.',
+        'A placement-readiness prototype trained on generated data to explore early readiness indicators — explicitly noted as a prototype that still requires validation against institutional outcomes.',
+      ],
+      contribution:
+        'I led the academic project team and contributed directly to system architecture, relational database design, and frontend planning to ensure consistent data flow across portals.',
+      prototypeNote:
+        'Prototype notice: The placement-readiness module was trained on generated data for academic demonstration and still requires institutional validation before real-world deployment.',
+    },
+  },
+  {
+    id: 'eduvault',
+    featured: false,
+    eyebrow: 'Digital learning · 2025',
+    title: 'EduVault',
+    subtitle: 'Smart E-Library with Student Progress Tracking System',
+    summary:
+      'A centralized smart e-library platform for organizing educational materials and helping students monitor their learning progress and resource usage.',
+    stack: ['ASP.NET Core', 'ASP.NET', 'SQL Server'],
+    caseStudy: {
+      problem:
+        'Students often lack a single structured repository for course materials paired with visibility into what they have studied and how their learning is progressing.',
+      features: [
+        'Centralized e-library repository for secure, organized storage and retrieval of educational resources.',
+        'Student progress tracking to monitor resource usage and individual learning journeys.',
+        'Role-aware content management backed by a structured relational schema.',
+      ],
+      contribution:
+        'I developed the resource storage, access, and management features, integrated student progress tracking, and designed both the student-facing interface and structured backend.',
+    },
+  },
+  {
+    id: 'railway',
+    featured: false,
+    eyebrow: 'Reservation system · 2024',
+    title: 'Railway Ticket Booking',
+    subtitle: 'Online Railway Train Ticket Booking System',
+    summary:
+      'A web application for finding trains, checking real-time seat availability, booking tickets, and managing cancellations through a clean booking flow.',
+    stack: ['PHP', 'MySQL', 'JavaScript', 'HTML', 'CSS'],
+    caseStudy: {
+      problem:
+        'Passengers need a straightforward, dependable workflow to search available trains, check seat capacity, book reservations, and cancel tickets without manual record errors.',
+      features: [
+        'User registration and account workflow for managing personal bookings.',
+        'Train schedule discovery and seat availability lookup.',
+        'End-to-end ticket booking and cancellation updates synchronized with relational records.',
+      ],
+      contribution:
+        'I implemented the user registration, train search, booking, and cancellation workflows, and built the MySQL relational database managing train schedules, seat availability, and user details.',
+    },
+  },
+];
+
+export const ABOUT_CONTENT = {
+  eyebrow: 'About me',
+  heading: 'From structured data to working software',
+  paragraphs: [
+    'My B.Sc. in Information Technology gave me a grounded foundation in programming, relational databases, and web development. At MIT World Peace University in Pune, I am building on that foundation through postgraduate computer science coursework and collaborative engineering projects such as EduPredict.',
+    'I enjoy working on the parts of a product that make it dependable — from schema design and backend API logic to clear, accessible interfaces that help people finish real tasks smoothly. Leading student teams and campus initiatives taught me how to coordinate work, communicate clearly, and take ownership of shared outcomes.',
+  ],
+  secondaryPhoto: {
+    src: '/assets/alternate-portrait.jpeg',
+    srcSet: '/assets/alternate-portrait-600w.webp 600w, /assets/alternate-portrait.webp 1200w',
+    sizes: '(max-width: 768px) 90vw, 340px',
+    width: 1200,
+    height: 1600,
+    alt: 'Faiz Alam Ansari wearing dark blazer and sunglasses outdoors',
+  },
+};
+
+export const SKILL_GROUPS = [
+  {
+    title: 'Backend & APIs',
+    items: ['Node.js', 'Express', 'ASP.NET Core', 'PHP', 'FastAPI'],
+  },
+  {
+    title: 'Frontend & Web',
+    items: ['HTML', 'CSS', 'JavaScript', 'React'],
+  },
+  {
+    title: 'Data & Languages',
+    items: ['Python', 'C#', 'SQL', 'MySQL', 'SQL Server', 'DBMS'],
+  },
+  {
+    title: 'Tools & CS Core',
+    items: ['Git', 'GitHub', 'VS Code', 'Visual Studio', 'OOP', 'Data Structures & Algorithms'],
+  },
+];
+
+export const EDUCATION = [
+  {
+    period: '2026 – 2028 (Expected)',
+    degree: 'M.Sc. in Computer Science',
+    institution: 'MIT World Peace University (MIT-WPU), Pune',
+    detail: 'Postgraduate focus on software systems, backend engineering, and structured data.',
+  },
+  {
+    period: '2023 – 2026',
+    degree: 'B.Sc. in Information Technology',
+    institution: 'BMIIT, Uka Tarsadia University',
+    detail: '8.63 / 10 CGPA (8.63 final SGPA)',
+  },
+];
+
+export const LEADERSHIP = [
+  {
+    period: '2025 – 2026 · BMIIT',
+    role: 'General Secretary',
+    detail:
+      'Represented the student body, coordinated across teams and faculty, and managed shared campus responsibilities.',
+  },
+  {
+    period: '2024 – 2025 · BMIIT',
+    role: 'Cultural Head & Class Representative (CR)',
+    detail: 'Organized cultural programming and acted as a liaison between students and faculty.',
+  },
+  {
+    period: 'Campus ambassadors & coordination',
+    role: 'NSS Ambassador · NEP Ambassador · Campus Transportation Coordinator',
+    detail:
+      'Supported National Service Scheme outreach, National Education Policy initiatives, and student transportation logistics.',
+  },
+];
+
+export const CERTIFICATIONS = [
+  'Junior Database Architecture (DBA)',
+  'CISL2012 / SCICLONE 2K24 – Solve The Unsolved',
+  'Java Web Development',
+];
+
+export const PERSONAL_NOTE =
+  'Outside coursework and software projects, I spend my free time cycling, listening to music, and travelling.';
+

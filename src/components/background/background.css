@@ -1,0 +1,185 @@
+.ib-root {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout style paint;
+}
+
+.ib-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* EFFECT 3: Animated Aurora Background */
+.ib-aurora-band {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.ib-aurora-1 {
+  width: min(85vw, 68rem);
+  height: min(46vh, 30rem);
+  top: -12%;
+  left: -10%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(124, 58, 237, 0.24) 0%,
+    rgba(91, 33, 182, 0.12) 45%,
+    transparent 74%
+  );
+  filter: blur(72px);
+  opacity: 0.85;
+}
+
+.ib-aurora-2 {
+  width: min(80vw, 64rem);
+  height: min(44vh, 28rem);
+  top: 18%;
+  right: -14%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(167, 139, 250, 0.2) 0%,
+    rgba(109, 40, 217, 0.11) 48%,
+    transparent 76%
+  );
+  filter: blur(80px);
+  opacity: 0.78;
+}
+
+.ib-aurora-3 {
+  width: min(92vw, 76rem);
+  height: min(40vh, 26rem);
+  bottom: -14%;
+  left: 12%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(139, 92, 246, 0.18) 0%,
+    rgba(76, 29, 149, 0.09) 50%,
+    transparent 76%
+  );
+  filter: blur(84px);
+  opacity: 0.75;
+}
+
+.ib-root[data-theme="light"] .ib-aurora-1 {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(139, 92, 246, 0.16) 0%,
+    rgba(167, 139, 250, 0.08) 48%,
+    transparent 74%
+  );
+}
+
+.ib-root[data-theme="light"] .ib-aurora-2 {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(196, 181, 253, 0.24) 0%,
+    rgba(124, 58, 237, 0.08) 50%,
+    transparent 76%
+  );
+}
+
+.ib-root[data-theme="light"] .ib-aurora-3 {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(167, 139, 250, 0.18) 0%,
+    rgba(196, 181, 253, 0.08) 50%,
+    transparent 76%
+  );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ib-aurora-1 {
+    animation: ibAuroraDrift1 22s ease-in-out infinite alternate;
+  }
+
+  .ib-aurora-2 {
+    animation: ibAuroraDrift2 27s ease-in-out infinite alternate;
+  }
+
+  .ib-aurora-3 {
+    animation: ibAuroraDrift3 31s ease-in-out infinite alternate;
+  }
+}
+
+.ib-root[data-reduced-motion="true"] .ib-aurora-band {
+  animation: none !important;
+}
+
+@keyframes ibAuroraDrift1 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(6vw, 4vh, 0) scale(1.08) rotate(5deg);
+  }
+  100% {
+    transform: translate3d(12vw, -2vh, 0) scale(0.96) rotate(-4deg);
+  }
+}
+
+@keyframes ibAuroraDrift2 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-7vw, 5vh, 0) scale(1.1) rotate(-6deg);
+  }
+  100% {
+    transform: translate3d(-12vw, -4vh, 0) scale(0.95) rotate(4deg);
+  }
+}
+
+@keyframes ibAuroraDrift3 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-5vw, -4vh, 0) scale(1.06);
+  }
+  100% {
+    transform: translate3d(6vw, -2vh, 0) scale(0.97);
+  }
+}
+
+/* EFFECT 1: Interactive Mouse Glow */
+.ib-mouse-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 30rem;
+  height: 30rem;
+  margin-left: -15rem;
+  margin-top: -15rem;
+  border-radius: 9999px;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(167, 139, 250, 0.075) 0%,
+    rgba(124, 58, 237, 0.038) 30%,
+    rgba(91, 33, 182, 0.012) 55%,
+    transparent 74%
+  );
+  mix-blend-mode: screen;
+  filter: blur(22px);
+  transition: opacity 0.45s ease;
+  will-change: transform, opacity;
+}
+
+.ib-root[data-theme="light"] .ib-mouse-glow {
+  background: radial-gradient(
+    circle at center,
+    rgba(124, 58, 237, 0.045) 0%,
+    rgba(139, 92, 246, 0.022) 32%,
+    rgba(167, 139, 250, 0.008) 56%,
+    transparent 74%
+  );
+  mix-blend-mode: multiply;
+}
+
