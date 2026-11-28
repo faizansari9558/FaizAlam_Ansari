@@ -10,9 +10,9 @@ export default function Hero({ onNavigate }) {
     >
       <div className="mx-auto w-[min(100%-2rem,76rem)] grid grid-cols-1 lg:grid-cols-[1.02fr_0.98fr] items-center gap-6 lg:gap-8">
         <div className="reveal-rise">
-          <p className="inline-flex items-center gap-2.5 px-3.5 py-1 rounded-full border border-[var(--line)] bg-[var(--surface)]/90 text-[var(--accent-bright)] text-xs font-bold tracking-[0.11em] uppercase shadow-xs">
+          <p className="inline-flex items-center gap-2 px-3 sm:px-3.5 py-1.5 sm:py-1 rounded-full border border-[var(--line)] bg-[var(--surface)]/90 text-[var(--accent-bright)] text-[0.68rem] sm:text-xs font-bold tracking-[0.08em] sm:tracking-[0.11em] uppercase shadow-xs">
             <span
-              className="inline-block size-2 rounded-full bg-[var(--accent-bright)]"
+              className="inline-block size-2 rounded-full bg-[var(--accent-bright)] shrink-0"
               aria-hidden="true"
             />
             <span>{SITE_META.availability}</span>
@@ -40,11 +40,11 @@ export default function Hero({ onNavigate }) {
             {SITE_META.heroLede}
           </p>
 
-          <div className="mt-5 flex flex-wrap items-center gap-3">
+          <div className="mt-5 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
             <a
               href="#work"
               onClick={(e) => onNavigate(e, 'home', '#work')}
-              className="btn-primary inline-flex items-center gap-2 min-h-11 px-5 py-2.5 rounded-full bg-[var(--button)] text-[var(--button-text)] text-sm sm:text-base font-bold no-underline shadow-[0_12px_30px_-10px_color-mix(in_oklab,var(--button)_65%,transparent)] hover:brightness-110 transition-all"
+              className="btn-primary inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-full bg-[var(--button)] text-[var(--button-text)] text-sm sm:text-base font-bold no-underline shadow-[0_12px_30px_-10px_color-mix(in_oklab,var(--button)_65%,transparent)] hover:brightness-110 transition-all"
             >
               <span>Explore selected work</span>
               <ArrowDownRight className="size-4" aria-hidden="true" />
@@ -53,14 +53,14 @@ export default function Hero({ onNavigate }) {
             <a
               href={SITE_META.resumeUrl}
               download="Faiz_Alam_Ansari_Resume.pdf"
-              className="inline-flex items-center gap-2 min-h-11 px-5 py-2.5 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--text)] text-sm sm:text-base font-semibold no-underline hover:border-[var(--accent-bright)] transition-colors"
+              className="inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--text)] text-sm sm:text-base font-semibold no-underline hover:border-[var(--accent-bright)] transition-colors"
             >
               <Download className="size-4 text-[var(--accent-bright)]" aria-hidden="true" />
               <span>Download résumé</span>
             </a>
           </div>
 
-          <ul className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-1.5 list-none p-0 m-0">
+          <ul className="mt-4 flex flex-wrap items-center gap-x-5 sm:gap-x-6 gap-y-1.5 list-none p-0 m-0">
             <li>
               <a
                 href={SITE_META.githubUrl}
@@ -86,7 +86,7 @@ export default function Hero({ onNavigate }) {
             <li>
               <a
                 href={`mailto:${SITE_META.email}`}
-                className="inline-flex items-center gap-2 min-h-10 text-sm font-semibold text-[var(--muted)] hover:text-[var(--accent-bright)] no-underline hover:underline underline-offset-4 transition-colors"
+                className="inline-flex items-center gap-2 min-h-10 text-xs sm:text-sm font-semibold text-[var(--muted)] hover:text-[var(--accent-bright)] no-underline hover:underline underline-offset-4 transition-colors break-all"
               >
                 <Mail className="size-4" aria-hidden="true" />
                 <span>{SITE_META.email}</span>

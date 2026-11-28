@@ -39,7 +39,7 @@ export default function ProjectsPage({ onNavigate }) {
           <article
             key={project.id}
             id={project.id}
-            className="panel-card rounded-3xl border border-[var(--line)] bg-[var(--surface)] p-6 sm:p-9 lg:p-10"
+            className="panel-card rounded-3xl border border-[var(--line)] bg-[var(--surface)] p-5 sm:p-9 lg:p-10"
           >
             <p className="text-xs font-bold tracking-[0.12em] uppercase text-[var(--accent)]">
               {project.eyebrow}

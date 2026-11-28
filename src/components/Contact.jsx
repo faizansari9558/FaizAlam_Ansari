@@ -181,7 +181,7 @@ export default function Contact() {
       id="contact"
       className="mx-auto w-[min(100%-2rem,76rem)] py-14 md:py-22 border-t border-[var(--line)]"
     >
-      <div className="panel-card rounded-3xl border border-[var(--line)] bg-[var(--surface)] p-7 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-2 gap-10">
+      <div className="panel-card rounded-3xl border border-[var(--line)] bg-[var(--surface)] p-5 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
         <div className="flex flex-col justify-between gap-6">
           <div>
             <p className="text-xs sm:text-sm font-bold tracking-[0.12em] uppercase text-[var(--accent-bright)] mb-2">
@@ -317,7 +317,7 @@ export default function Contact() {
           <div className="pt-1 flex flex-col items-start gap-2">
             <button
               type="submit"
-              className="btn-primary inline-flex items-center gap-2 min-h-12 px-6 py-2.5 rounded-full bg-[var(--button)] text-[var(--button-text)] font-bold hover:brightness-110 transition-all cursor-pointer"
+              className="btn-primary w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-12 px-6 py-2.5 rounded-full bg-[var(--button)] text-[var(--button-text)] font-bold hover:brightness-110 transition-all cursor-pointer"
             >
               <Send className="size-4" aria-hidden="true" />
               <span>Open email draft</span>

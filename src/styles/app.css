@@ -385,10 +385,16 @@ body {
 }
 
 /* Nav links + non-color current page indicator */
+.site-header:not(.is-wide) .nav-link {
+  width: 100%;
+  justify-content: flex-start;
+  padding-inline: 1rem;
+}
+
 .nav-link {
   display: inline-flex;
   align-items: center;
-  min-block-size: 2.5rem;
+  min-block-size: 2.65rem;
   padding-inline: 0.95rem;
   border-radius: 9999px;
   color: var(--muted);

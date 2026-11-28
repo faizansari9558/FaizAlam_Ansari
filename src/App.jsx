@@ -5,9 +5,10 @@ import SelectedWork from './components/SelectedWork';
 import AboutSkills from './components/AboutSkills';
 import Journey from './components/Journey';
 import Contact from './components/Contact';
+import Footer from './components/Footer';
 import ProjectsPage from './components/ProjectsPage';
 import InteractiveBackground from './components/background/InteractiveBackground';
-import { PAGE_METADATA, SITE_META } from './data/portfolio';
+import { PAGE_METADATA } from './data/portfolio';
 
 function detectInitialPage() {
   if (document.body.dataset.page === 'projects') {
@@ -130,20 +131,7 @@ export default function App() {
         )}
       </main>
 
-      <footer className="border-t border-[var(--line)] relative z-10">
-        <div className="mx-auto w-[min(100%-2rem,74rem)] py-6 flex flex-wrap items-center justify-between gap-4 text-sm text-[var(--muted)]">
-          <span>{SITE_META.copyright}</span>
-          <a
-            href={page === 'projects' ? '/index.html#contact' : '#top'}
-            onClick={(e) =>
-              handleNavigate(e, page === 'projects' ? 'home' : 'home', page === 'projects' ? '#contact' : '#top')
-            }
-            className="inline-flex items-center min-h-11 font-semibold text-[var(--muted)] hover:text-[var(--accent)] no-underline hover:underline underline-offset-4"
-          >
-            {page === 'projects' ? 'Get in touch' : 'Back to top'}
-          </a>
-        </div>
-      </footer>
+      <Footer activePage={page} onNavigate={handleNavigate} />
     </div>
   );
 }

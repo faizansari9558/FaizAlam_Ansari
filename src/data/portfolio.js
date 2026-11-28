@@ -4,7 +4,7 @@ export const SITE_META = {
   firstLine: 'Faiz Alam',
   lastLine: 'Ansari.',
   role: 'Junior Software Developer',
-  subRole: 'Full-Stack Development & Backend Development',
+  subRole: 'Full-Stack & Backend Development',
   availability: 'Open to internships & entry-level roles',
   location: 'Pune, India',
   universityBadge: 'M.Sc. CS · MIT-WPU',
@@ -155,7 +155,19 @@ export const EDUCATION = [
     period: '2023 – 2026',
     degree: 'B.Sc. in Information Technology',
     institution: 'BMIIT, Uka Tarsadia University',
-    detail: '8.63 / 10 CGPA (8.63 final SGPA)',
+    detail: '8.63 / 10 CGPA (7.57 Final SGPA)',
+  },
+  {
+    period: '2020 Higher Secondary',
+    degree: '12th',
+    institution: 'Shree K. B. Patel English Medium Higher Secondary School, Vyara',
+    detail: '78.50 Percentage',
+  },
+  {
+    period: '2018 Secondary School',
+    degree: '10th',
+    institution: 'Shree K. B. Patel English Medium Higher Secondary School, Vyara',
+    detail: '57.26 Percentage',
   },
 ];
 
@@ -177,12 +189,51 @@ export const LEADERSHIP = [
     detail:
       'Supported National Service Scheme outreach, National Education Policy initiatives, and student transportation logistics.',
   },
+  {
+    period: '2020 – 2023 · Bicycle Showroom',
+    role: 'Salesman',
+    detail:
+      'Assisted customers with product selection, handled showroom sales, and managed day-to-day customer service.',
+  },
 ];
 
 export const CERTIFICATIONS = [
-  'Junior Database Architecture (DBA)',
-  'CISL2012 / SCICLONE 2K24 – Solve The Unsolved',
-  'Java Web Development',
+  {
+    id: 'sciclone-digital-brain',
+    title: 'Building a Digital Second Brain, SciClone 2K24 — Uka Tarsadia University',
+    issuer: 'Chhotubhai Gopalbhai Patel Institute of Technology, UTU',
+    date: '13 Sept 2024',
+    image: '/assets/certificates/sciclone-2k24-digital-second-brain.jpg',
+  },
+  {
+    id: 'udemy-oracle-dba',
+    title: 'Oracle DBA 11g/12c - Database Administration for Junior DBA — Udemy',
+    issuer: 'Udemy · Amarnath Reddy',
+    date: '17 Sept 2025',
+    image: '/assets/certificates/udemy-oracle-dba-junior-dba.jpg',
+  },
+  {
+    id: 'tecxplore-convocraft',
+    title: 'ConvoCraft (Chatbot), TecXplore 3.0 — Uka Tarsadia University',
+    issuer: 'Asha M. Tarsadia Institute of Computer Science and Technology, UTU',
+    date: '18–20 Feb 2026',
+    image: '/assets/certificates/tecxplore-convocraft-chatbot.jpg',
+  },
+  {
+    id: 'codechef-advanced-java',
+    title: 'Advanced Java — CodeChef',
+    issuer: 'CodeChef Pro',
+    date: '8 Oct 2026',
+    image: '/assets/certificates/codechef-advanced-java.jpg',
+  },
+  {
+    id: 'cisco-cybersecurity',
+    title: 'Introduction to Cybersecurity — Cisco Networking Academy',
+    issuer: 'Cisco Networking Academy · EdCreate Foundation',
+    date: '25 Nov 2026',
+    image: '/assets/certificates/cisco-introduction-to-cybersecurity.jpg',
+  },
+
 ];
 
 export const PERSONAL_NOTE =

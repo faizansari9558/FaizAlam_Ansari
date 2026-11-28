@@ -63,9 +63,9 @@ export default function AboutSkills() {
 
       {/* Editorial About split inspired by reference 03 */}
       <div className="grid grid-cols-1 lg:grid-cols-[0.76fr_1.24fr] items-center gap-10 lg:gap-14 pt-12 border-t border-[var(--line)]">
-        <div className="relative mx-auto w-full max-w-[20.5rem] lg:max-w-none">
+        <div className="relative mx-auto w-full max-w-[19.5rem] sm:max-w-[20.5rem] lg:max-w-none">
           <div
-            className="absolute -inset-3 translate-x-2.5 translate-y-2.5 rounded-[2rem] bg-[var(--accent-soft)] border border-[var(--line)] -z-10"
+            className="absolute -inset-2 sm:-inset-3 translate-x-1.5 sm:translate-x-2.5 translate-y-1.5 sm:translate-y-2.5 rounded-[2rem] bg-[var(--accent-soft)] border border-[var(--line)] -z-10"
             aria-hidden="true"
           />
           <div className="overflow-hidden rounded-[2rem] border border-[var(--line)] bg-[var(--surface)] shadow-[0_24px_48px_-20px_rgba(10,6,22,0.45)]">
@@ -106,17 +106,17 @@ export default function AboutSkills() {
             ))}
           </div>
 
-          <div className="mt-7 pt-6 border-t border-[var(--line)] grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="mt-7 pt-6 border-t border-[var(--line)] grid grid-cols-2 sm:grid-cols-3 gap-4">
             <div>
-              <p className="text-lg font-extrabold text-[var(--text)] m-0">M.Sc. CS</p>
+              <p className="text-base sm:text-lg font-extrabold text-[var(--text)] m-0">M.Sc. CS</p>
               <p className="text-xs sm:text-sm text-[var(--muted)] m-0">MIT-WPU, Pune (2026–28)</p>
             </div>
             <div>
-              <p className="text-lg font-extrabold text-[var(--text)] m-0">8.63 CGPA</p>
+              <p className="text-base sm:text-lg font-extrabold text-[var(--text)] m-0">8.63 CGPA</p>
               <p className="text-xs sm:text-sm text-[var(--muted)] m-0">B.Sc. IT, Uka Tarsadia</p>
             </div>
-            <div>
-              <p className="text-lg font-extrabold text-[var(--text)] m-0">General Secretary</p>
+            <div className="col-span-2 sm:col-span-1">
+              <p className="text-base sm:text-lg font-extrabold text-[var(--text)] m-0">General Secretary</p>
               <p className="text-xs sm:text-sm text-[var(--muted)] m-0">BMIIT Campus Leadership</p>
             </div>
           </div>

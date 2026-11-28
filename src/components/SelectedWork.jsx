@@ -32,7 +32,7 @@ export default function SelectedWork({ onNavigate }) {
 
       {/* Featured project: EduPredict */}
       <article className="panel-card card-lift overflow-hidden rounded-3xl border border-[var(--line)] bg-[var(--surface)] hover:border-[var(--accent)]/60 grid grid-cols-1 lg:grid-cols-[0.92fr_1.08fr]">
-        <div className="p-7 sm:p-9 lg:p-10 flex flex-col justify-between gap-6">
+        <div className="p-5 sm:p-9 lg:p-10 flex flex-col justify-between gap-6">
           <div>
             <p className="text-xs font-bold tracking-[0.12em] uppercase text-[var(--accent-bright)]">
               {featured.eyebrow}
@@ -73,7 +73,7 @@ export default function SelectedWork({ onNavigate }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-center p-6 sm:p-8 lg:p-10 bg-[radial-gradient(ellipse_at_55%_45%,#4c3178,#1c142d_78%)]">
+        <div className="flex items-center justify-center p-4 sm:p-8 lg:p-10 bg-[radial-gradient(ellipse_at_55%_45%,#4c3178,#1c142d_78%)]">
           <img
             src={featured.image.src}
             srcSet={featured.image.srcSet}
@@ -93,7 +93,7 @@ export default function SelectedWork({ onNavigate }) {
         {secondary.map((project) => (
           <article
             key={project.id}
-            className="panel-card card-lift rounded-3xl border border-[var(--line)] bg-[var(--surface)] hover:border-[var(--accent)]/60 p-7 sm:p-8 flex flex-col justify-between gap-5"
+            className="panel-card card-lift rounded-3xl border border-[var(--line)] bg-[var(--surface)] hover:border-[var(--accent)]/60 p-5 sm:p-8 flex flex-col justify-between gap-5"
           >
             <div>
               <p className="text-xs font-bold tracking-[0.12em] uppercase text-[var(--accent-bright)]">
