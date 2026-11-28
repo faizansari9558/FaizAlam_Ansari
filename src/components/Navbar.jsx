@@ -238,10 +238,10 @@ export default function Navbar({ activePage, activeTab, onNavigate }) {
           </span>
           <span className="hidden sm:inline-flex flex-col leading-tight border-l border-[var(--line)] pl-2.5">
             <span className="text-xs font-bold tracking-tight text-[var(--text)]">
-              Faiz Alam Ansari
+              {SITE_META.name}
             </span>
             <span className="text-[0.68rem] font-medium text-[var(--muted)]">
-              Full-Stack &amp; Backend
+              {SITE_META.role}
             </span>
           </span>
         </a>
