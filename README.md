@@ -12,7 +12,7 @@ Personal developer portfolio for **Faiz Alam Ansari** (**Junior Software Develop
 
 - **Editorial Hero & Portrait Stage:** Cutout portrait composition with layered backdrop typography, responsive sizing for desktop and mobile, direct résumé download, and social links.
 - **Interactive Background System (`src/components/background/`):** Four non-intrusive visual layers (`AuroraBackground`, `ParticleBackground`, `LiquidTrail`, and `MouseGlow`) tuned for both dark and light themes and scaled down on smaller/reduced-motion devices.
-- **Selected Work & Multi-Page Case Studies:** Featured **EduPredict** showcase plus **EduVault** and **Railway Ticket Booking**, with dedicated detailed case studies on `/projects` (`projects.html`).
+- **Selected Work & Multi-Page Case Studies:** Featured **EduPredict** showcase plus **EduVault** and **Railway Ticket Booking**, with dedicated detailed case studies (plus **VERIFY** research project) and Project Required Documents (PRD PDFs) on `/projects` (`projects.html`).
 - **About, Skills & Journey:**
   - Categorized technical skills grid and editorial biography.
   - **Education** timeline (M.Sc. CS, B.Sc. IT, 12th, and 10th) and **Leadership & experience** timeline (campus leadership roles and Salesman experience).
@@ -35,6 +35,7 @@ Personal developer portfolio for **Faiz Alam Ansari** (**Junior Software Develop
 ├── public/
 │   └── assets/
 │       ├── certificates/       # Click-to-view certificate images (.jpg)
+│       ├── docs/               # Project Required Documents (PRD PDFs & VERIFY synopsis)
 │       ├── Faiz_Resume.pdf     # Downloadable résumé PDF
 │       └── ...                 # Optimized WebP/PNG/JPEG portraits & screenshots
 ├── src/

@@ -1,9 +1,9 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, FileText } from 'lucide-react';
 import { PROJECTS } from '../data/portfolio';
 
 export default function SelectedWork({ onNavigate }) {
   const featured = PROJECTS.find((p) => p.featured) || PROJECTS[0];
-  const secondary = PROJECTS.filter((p) => p.id !== featured.id);
+  const secondary = PROJECTS.filter((p) => p.id !== featured.id && !p.caseStudyOnly);
 
   return (
     <section
@@ -62,14 +62,28 @@ export default function SelectedWork({ onNavigate }) {
               ))}
             </ul>
 
-            <a
-              href={`/projects.html#${featured.id}`}
-              onClick={(e) => onNavigate(e, 'projects', `#${featured.id}`)}
-              className="inline-flex items-center gap-2 min-h-11 px-5 py-2 rounded-full border border-[var(--line)] bg-[var(--surface-elevated)] text-sm text-[var(--text)] font-semibold no-underline hover:border-[var(--accent-bright)] transition-colors"
-            >
-              <span>Read case study</span>
-              <ArrowUpRight className="size-4 text-[var(--accent-bright)]" aria-hidden="true" />
-            </a>
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={`/projects.html#${featured.id}`}
+                onClick={(e) => onNavigate(e, 'projects', `#${featured.id}`)}
+                className="inline-flex items-center gap-2 min-h-11 px-5 py-2 rounded-full border border-[var(--line)] bg-[var(--surface-elevated)] text-sm text-[var(--text)] font-semibold no-underline hover:border-[var(--accent-bright)] transition-colors"
+              >
+                <span>Read case study</span>
+                <ArrowUpRight className="size-4 text-[var(--accent-bright)]" aria-hidden="true" />
+              </a>
+
+              {featured.prd && (
+                <a
+                  href={featured.prd.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 min-h-11 px-4 py-2 rounded-full border border-[var(--accent)]/35 bg-[var(--accent-soft)]/50 text-sm font-semibold text-[var(--accent-bright)] no-underline hover:border-[var(--accent)] transition-colors"
+                >
+                  <FileText className="size-4" aria-hidden="true" />
+                  <span>View PRD</span>
+                </a>
+              )}
+            </div>
           </div>
         </div>
 
@@ -116,14 +130,28 @@ export default function SelectedWork({ onNavigate }) {
                 ))}
               </ul>
 
-              <a
-                href={`/projects.html#${project.id}`}
-                onClick={(e) => onNavigate(e, 'projects', `#${project.id}`)}
-                className="inline-flex items-center gap-1.5 min-h-11 font-semibold text-[var(--accent-bright)] no-underline hover:underline underline-offset-4"
-              >
-                <span>Read {project.title} case study</span>
-                <ArrowUpRight className="size-4" aria-hidden="true" />
-              </a>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+                <a
+                  href={`/projects.html#${project.id}`}
+                  onClick={(e) => onNavigate(e, 'projects', `#${project.id}`)}
+                  className="inline-flex items-center gap-1.5 min-h-11 font-semibold text-[var(--accent-bright)] no-underline hover:underline underline-offset-4"
+                >
+                  <span>Read {project.title} case study</span>
+                  <ArrowUpRight className="size-4" aria-hidden="true" />
+                </a>
+
+                {project.prd && (
+                  <a
+                    href={project.prd.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 min-h-11 text-sm font-semibold text-[var(--muted)] hover:text-[var(--accent-bright)] no-underline hover:underline underline-offset-4"
+                  >
+                    <FileText className="size-4" aria-hidden="true" />
+                    <span>View PRD</span>
+                  </a>
+                )}
+              </div>
             </div>
           </article>
         ))}

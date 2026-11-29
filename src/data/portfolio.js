@@ -26,7 +26,7 @@ export const PAGE_METADATA = {
   projects: {
     title: 'Project Case Studies | Faiz Alam Ansari',
     description:
-      'Detailed project case studies by Faiz Alam Ansari: EduPredict, EduVault, and Railway Ticket Booking — covering problem statements, implemented features, individual contributions, and technical stacks.',
+      'Detailed project case studies by Faiz Alam Ansari: EduPredict, EduVault, Railway Ticket Booking, and VERIFY — covering problem statements, implemented features, individual contributions, and technical stacks.',
   },
 };
 
@@ -63,6 +63,12 @@ export const PROJECTS = [
       prototypeNote:
         'Prototype notice: The placement-readiness module was trained on generated data for academic demonstration and still requires institutional validation before real-world deployment.',
     },
+    prd: {
+      title: 'EduPredict — Detailed Project Report & PRD',
+      pages: '50 pages · PDF',
+      url: '/assets/docs/EduPredict_PRD.pdf',
+      downloadName: 'EduPredict_PRD.pdf',
+    },
   },
   {
     id: 'eduvault',
@@ -73,6 +79,13 @@ export const PROJECTS = [
     summary:
       'A centralized smart e-library platform for organizing educational materials and helping students monitor their learning progress and resource usage.',
     stack: ['ASP.NET Core', 'ASP.NET', 'SQL Server'],
+    image: {
+      src: '/assets/eduvault.jpg',
+      width: 1024,
+      height: 486,
+      alt: 'EduVault landing page showing Smarter Learning Starts with EduVault, Digital Library, Smart Progress Tracking, and Quiz Based Learning features',
+      caption: 'EduVault web interface showcasing digital library access, progress tracking, and quiz-based learning',
+    },
     caseStudy: {
       problem:
         'Students often lack a single structured repository for course materials paired with visibility into what they have studied and how their learning is progressing.',
@@ -84,6 +97,12 @@ export const PROJECTS = [
       contribution:
         'I developed the resource storage, access, and management features, integrated student progress tracking, and designed both the student-facing interface and structured backend.',
     },
+    prd: {
+      title: 'EduVault — Project Report & System Specification (PRD)',
+      pages: '76 pages · PDF',
+      url: '/assets/docs/EduVault_PRD.pdf',
+      downloadName: 'EduVault_PRD.pdf',
+    },
   },
   {
     id: 'railway',
@@ -94,6 +113,13 @@ export const PROJECTS = [
     summary:
       'A web application for finding trains, checking real-time seat availability, booking tickets, and managing cancellations through a clean booking flow.',
     stack: ['PHP', 'MySQL', 'JavaScript', 'HTML', 'CSS'],
+    image: {
+      src: '/assets/railway.jpg',
+      width: 735,
+      height: 548,
+      alt: 'Online Railway Ticket Reservation booking interface showing station search, travel date, quota selection, and train class availability',
+      caption: 'Online Railway Ticket Reservation train search and class availability booking interface',
+    },
     caseStudy: {
       problem:
         'Passengers need a straightforward, dependable workflow to search available trains, check seat capacity, book reservations, and cancel tickets without manual record errors.',
@@ -104,6 +130,57 @@ export const PROJECTS = [
       ],
       contribution:
         'I implemented the user registration, train search, booking, and cancellation workflows, and built the MySQL relational database managing train schedules, seat availability, and user details.',
+    },
+    prd: {
+      title: 'Online Railway Ticket Reservation System — Project Report & PRD',
+      pages: '55 pages · PDF',
+      url: '/assets/docs/Railway_Ticket_Reservation_PRD.pdf',
+      downloadName: 'Railway_Ticket_Reservation_PRD.pdf',
+    },
+  },
+  {
+    id: 'verify',
+    featured: false,
+    caseStudyOnly: true,
+    eyebrow: 'Research-based project · 2026',
+    title: 'VERIFY',
+    subtitle: 'Blockchain-Based Verification System for Digital Content Authenticity and Deepfake Detection',
+    summary:
+      'An image and video verification prototype combining forensic screening, SHA-256 and 64-bit DCT perceptual fingerprints, a local canonical hash-chained ledger, and Ethereum-compatible smart-contract anchoring.',
+    stack: [
+      'Digital Forensics',
+      'SHA-256',
+      '64-bit DCT pHash',
+      'Canonical Ledger',
+      'Smart Contracts',
+      'Ganache',
+    ],
+    image: {
+      src: '/assets/verify.jpg',
+      width: 1024,
+      height: 448,
+      alt: 'VERIFY web interface showing media upload, SHA-256 exact match lookup, Ganache blockchain anchor status, and PDF certificate download',
+      caption: 'VERIFY lookup and verification interface showing exact SHA-256 match, Ganache anchor status, and downloadable PDF certificate',
+    },
+    caseStudy: {
+      problem:
+        'Images and videos are routinely recompressed, edited, or AI-generated across social platforms, stripping metadata and shifting statistical signals. Reviewers need an interpretable workflow to inspect forensic cues, check exact or visually similar prior records, and verify audit-trail integrity.',
+      features: [
+        'Heuristic forensic screening across noise residuals, regional edge density, and available metadata for submitted images and sampled video frames.',
+        'Dual fingerprinting using SHA-256 over raw bytes for exact copies and 64-bit DCT perceptual hashing (pHash) for visually similar candidate retrieval.',
+        'Two-path workflow supporting instant lookup by file, SHA-256 digest, or Verification ID alongside new verification event registration and PDF certificate export.',
+        'Tamper-evident local canonical hash-chained ledger paired with smart-contract event anchoring in the demonstrated local Ganache environment.',
+      ],
+      contribution:
+        'Designed and implemented the integrated verification workflow, versioned canonical ledger serialization, and the three-part research evaluation protocol covering forensic screening (RQ1), fingerprint stability (RQ2), and ledger integrity checks (RQ3).',
+      prototypeNote:
+        'Research prototype notice: Evaluated in a local Ganache development environment with planned benchmark datasets pending; sampled-frame video analysis excludes audio sync and C2PA signed capture provenance.',
+    },
+    prd: {
+      title: 'VERIFY — Research Paper Synopsis & Evaluation Protocol',
+      pages: '18 pages · PDF',
+      url: '/assets/docs/VERIFY_Research_Synopsis.pdf',
+      downloadName: 'VERIFY_Research_Synopsis.pdf',
     },
   },
 ];
