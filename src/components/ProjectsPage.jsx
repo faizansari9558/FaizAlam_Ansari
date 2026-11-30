@@ -74,7 +74,7 @@ export default function ProjectsPage({ onNavigate }) {
 
             {project.image && (
               <figure className="mt-6 max-w-[48rem] m-0">
-                <div className="overflow-hidden rounded-2xl border border-[var(--line)] bg-[radial-gradient(ellipse_at_55%_45%,#594087,#261b3e_78%)] p-3 sm:p-5">
+                <div className="overflow-hidden rounded-2xl border border-[var(--line)] bg-[radial-gradient(ellipse_at_55%_45%,color-mix(in_oklab,var(--accent)_42%,#1c142d),#14101f_78%)] p-3 sm:p-5">
                   <img
                     src={project.image.src}
                     srcSet={project.image.srcSet || undefined}

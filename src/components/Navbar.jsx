@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight, Menu, Moon, Sun, X } from 'lucide-react';
 import { SITE_META } from '../data/portfolio';
+import ThemeColorSelector from './theme/ThemeColorSelector';
 
 const STORAGE_KEY = 'faiz-color-scheme';
 
@@ -274,11 +275,13 @@ export default function Navbar({ activePage, activeTab, onNavigate }) {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <ThemeColorSelector />
+
           <button
             type="button"
             onClick={handleToggleTheme}
-            className="theme-toggle inline-flex items-center gap-1.5 min-h-11 px-3.5 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--text)] text-xs sm:text-sm font-semibold hover:border-[var(--accent-bright)] transition-colors cursor-pointer"
+            className="theme-toggle inline-flex items-center gap-1.5 min-h-11 px-2.5 sm:px-3.5 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--text)] text-xs sm:text-sm font-semibold hover:border-[var(--accent-bright)] transition-colors cursor-pointer"
           >
             <span className="icon-to-light items-center" aria-hidden="true">
               <Sun className="size-4 text-[var(--accent-bright)]" />
@@ -302,7 +305,7 @@ export default function Navbar({ activePage, activeTab, onNavigate }) {
           <button
             ref={menuButtonRef}
             type="button"
-            className="menu-button inline-flex items-center gap-1.5 min-h-11 px-3.5 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--text)] text-sm font-semibold hover:border-[var(--accent-bright)] transition-colors cursor-pointer"
+            className="menu-button inline-flex items-center gap-1.5 min-h-11 px-2.5 sm:px-3.5 rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--text)] text-sm font-semibold hover:border-[var(--accent-bright)] transition-colors cursor-pointer"
             popoverTarget="site-menu"
             popoverTargetAction="toggle"
             aria-controls="site-menu"

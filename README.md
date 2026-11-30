@@ -18,7 +18,7 @@ Personal developer portfolio for **Faiz Alam Ansari** (**Junior Software Develop
   - **Education** timeline (M.Sc. CS, B.Sc. IT, 12th, and 10th) and **Leadership & experience** timeline (campus leadership roles and Salesman experience).
   - **Certifications & activities** with click-to-preview modal displaying high-resolution certificate photos stored locally in `public/assets/certificates/`.
   - **Beyond technology** interests, current availability, and résumé download.
-- **Accessible Contact & Navigation:** Responsive popover navigation, dark/light theme toggle (`light-dark()` + `localStorage` sync), accessible form validation (`mailto:` draft builder with one-click email copy), and structured footer.
+- **Accessible Contact, Theme Customizer & Navigation:** Responsive popover navigation, dark/light theme toggle (`light-dark()` + `localStorage` sync), **interactive circular accent colour selector** (`#7C3AED` purple default, 12 preset swatches + custom HEX picker synced to all UI & background animations), accessible form validation, and structured footer.
 
 ## Tech Stack
 
@@ -53,7 +53,8 @@ Personal developer portfolio for **Faiz Alam Ansari** (**Junior Software Develop
 │   │   ├── Footer.jsx          # Site footer with quick navigation & social cards
 │   │   ├── ProjectsPage.jsx    # Detailed case studies view
 │   │   ├── SocialMarks.jsx     # GitHub & LinkedIn SVG marks
-│   │   └── background/         # InteractiveBackground, Aurora, Particles, LiquidTrail, MouseGlow
+│   │   ├── background/         # InteractiveBackground, Aurora, Particles, LiquidTrail, MouseGlow
+│   │   └── theme/              # ThemeColorProvider, ThemeColorSelector, ColorSwatch, CustomColorPicker
 │   └── styles/
 │       └── app.css             # Theme tokens, responsive typography, and utility styles
 └── site/                       # Preserved baseline static HTML/CSS/JS site

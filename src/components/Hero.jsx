@@ -243,9 +243,9 @@ export default function Hero({ onNavigate }) {
       >
         <defs>
           <linearGradient id="heroWave" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#6d28d9" stopOpacity="0.12" />
-            <stop offset="50%" stopColor="#8b5cf6" stopOpacity="0.45" />
-            <stop offset="100%" stopColor="#6d28d9" stopOpacity="0.12" />
+            <stop offset="0%" stopColor="var(--accent)" stopOpacity="0.14" />
+            <stop offset="50%" stopColor="var(--button)" stopOpacity="0.45" />
+            <stop offset="100%" stopColor="var(--accent)" stopOpacity="0.14" />
           </linearGradient>
         </defs>
         <path
@@ -255,7 +255,7 @@ export default function Hero({ onNavigate }) {
         <path
           d="M0,78 C240,18 480,108 720,56 C960,4 1200,92 1440,36"
           fill="none"
-          stroke="#a78bfa"
+          stroke="var(--accent-bright)"
           strokeOpacity="0.45"
           strokeWidth="1.5"
         />

@@ -87,7 +87,7 @@ export default function SelectedWork({ onNavigate }) {
           </div>
         </div>
 
-        <div className="flex items-center justify-center p-4 sm:p-8 lg:p-10 bg-[radial-gradient(ellipse_at_55%_45%,#4c3178,#1c142d_78%)]">
+        <div className="flex items-center justify-center p-4 sm:p-8 lg:p-10 bg-[radial-gradient(ellipse_at_55%_45%,color-mix(in_oklab,var(--accent)_42%,#1c142d),#14101f_78%)]">
           <img
             src={featured.image.src}
             srcSet={featured.image.srcSet}

@@ -51,6 +51,10 @@
   --success: var(--success-light);
   --scrollbar-thumb: #7b6f93;
   --scrollbar-track: #ebe6f7;
+  --accent-rgb: 124, 58, 237;
+  --accent-bright-rgb: 167, 139, 250;
+  --accent-deep-rgb: 91, 33, 182;
+  --accent-light-rgb: 139, 92, 246;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -410,9 +414,10 @@ body {
 }
 
 .nav-link[data-active="true"] {
-  color: var(--canvas);
-  background: var(--text);
+  color: var(--button-text);
+  background: var(--button);
   border: 1px solid transparent;
+  box-shadow: 0 4px 14px -4px color-mix(in oklab, var(--button) 55%, transparent);
   text-decoration: none;
 }
 

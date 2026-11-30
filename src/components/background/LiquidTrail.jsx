@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { useThemeColor } from '../theme/ThemeColorProvider';
 
 /*
  * Lightweight WebGL Eulerian fluid simulation (advection + divergence + Jacobi pressure + gradient subtract + dye dissipation)
@@ -194,22 +195,17 @@ function createDoubleFBO(gl, w, h, internalFormat, format, type, filter) {
   };
 }
 
-function getSplatPalette(theme, idx) {
-  const darkColors = [
-    [0.44, 0.2, 0.78],
-    [0.54, 0.31, 0.88],
-    [0.68, 0.52, 0.94],
-  ];
-  const lightColors = [
-    [0.36, 0.16, 0.68],
-    [0.48, 0.24, 0.82],
-    [0.6, 0.42, 0.9],
-  ];
-  const list = theme === 'light' ? lightColors : darkColors;
+function getSplatPalette(theme, idx, tokens) {
+  const toUnit = (c) => [c.r / 255, c.g / 255, c.b / 255];
+  const list =
+    theme === 'light'
+      ? [toUnit(tokens.accentLight), toUnit(tokens.baseRgb), toUnit(tokens.glowBrightRgb)]
+      : [toUnit(tokens.deepRgb), toUnit(tokens.baseRgb), toUnit(tokens.glowBrightRgb)];
   return list[idx % list.length];
 }
 
 export default function LiquidTrail({ enabled, theme, tier, paused }) {
+  const { animatedTokensRef } = useThemeColor();
   const canvasRef = useRef(null);
   const themeRef = useRef(theme);
   themeRef.current = theme;
@@ -330,7 +326,7 @@ export default function LiquidTrail({ enabled, theme, tier, paused }) {
           blit(splatProg, velocity.write.fbo, simW, simH);
           velocity.swap();
 
-          const col = getSplatPalette(themeRef.current, colorSeq++);
+          const col = getSplatPalette(themeRef.current, colorSeq++, animatedTokensRef.current);
           bindTex(0, dye.read.tex, splatProg.uniforms.uTarget);
           gl.uniform3f(splatProg.uniforms.uValue, col[0] * 0.26, col[1] * 0.26, col[2] * 0.26);
           gl.uniform1f(splatProg.uniforms.uRadius, 0.0036);
@@ -517,6 +513,7 @@ export default function LiquidTrail({ enabled, theme, tier, paused }) {
     let rafId = 0;
 
     const addBlob = (x, y, vx, vy) => {
+      const baseHue = animatedTokensRef.current.hue ?? 265;
       blobs.push({
         x,
         y,
@@ -524,7 +521,7 @@ export default function LiquidTrail({ enabled, theme, tier, paused }) {
         vy: vy * 0.25 + (Math.random() - 0.5) * 0.6,
         r: 20 + Math.random() * 12,
         life: 1,
-        hue: 262 + Math.random() * 24,
+        hue: (baseHue - 10 + Math.random() * 24 + 360) % 360,
       });
       if (blobs.length > 60) blobs.shift();
     };

@@ -1,19 +1,35 @@
 import { useEffect, useRef } from 'react';
+import { useThemeColor } from '../theme/ThemeColorProvider';
 
-const PALETTES = {
-  dark: {
-    dots: ['rgba(196, 181, 253, 0.55)', 'rgba(167, 139, 250, 0.5)', 'rgba(139, 92, 246, 0.45)'],
-    lineRgb: '167, 139, 250',
+function buildParticlePalette(theme, tokens) {
+  const toRgba = (c, alpha) =>
+    `rgba(${Math.round(c.r)}, ${Math.round(c.g)}, ${Math.round(c.b)}, ${alpha})`;
+
+  if (theme === 'light') {
+    return {
+      dots: [
+        toRgba(tokens.accentLight, 0.34),
+        toRgba(tokens.baseRgb, 0.3),
+        toRgba(tokens.glowBrightRgb, 0.28),
+      ],
+      lineRgb: `${Math.round(tokens.accentLight.r)}, ${Math.round(tokens.accentLight.g)}, ${Math.round(tokens.accentLight.b)}`,
+      lineMaxAlpha: 0.11,
+    };
+  }
+
+  return {
+    dots: [
+      toRgba(tokens.glowBrightRgb, 0.55),
+      toRgba(tokens.accentDark, 0.5),
+      toRgba(tokens.baseRgb, 0.45),
+    ],
+    lineRgb: `${Math.round(tokens.accentDark.r)}, ${Math.round(tokens.accentDark.g)}, ${Math.round(tokens.accentDark.b)}`,
     lineMaxAlpha: 0.16,
-  },
-  light: {
-    dots: ['rgba(109, 40, 217, 0.34)', 'rgba(124, 58, 237, 0.3)', 'rgba(139, 92, 246, 0.28)'],
-    lineRgb: '109, 40, 217',
-    lineMaxAlpha: 0.11,
-  },
-};
+  };
+}
 
 export default function ParticleBackground({ theme, tier, reducedMotion, paused }) {
+  const { animatedTokensRef } = useThemeColor();
   const canvasRef = useRef(null);
   const themeRef = useRef(theme);
   themeRef.current = theme;
@@ -74,7 +90,7 @@ export default function ParticleBackground({ theme, tier, reducedMotion, paused 
     };
 
     const renderFrame = (animate) => {
-      const palette = PALETTES[themeRef.current] || PALETTES.dark;
+      const palette = buildParticlePalette(themeRef.current, animatedTokensRef.current);
       ctx.clearRect(0, 0, width, height);
 
       for (let i = 0; i < particles.length; i++) {

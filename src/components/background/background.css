@@ -28,8 +28,8 @@
   left: -10%;
   background: radial-gradient(
     ellipse at center,
-    rgba(124, 58, 237, 0.24) 0%,
-    rgba(91, 33, 182, 0.12) 45%,
+    rgba(var(--accent-rgb, 124, 58, 237), 0.24) 0%,
+    rgba(var(--accent-deep-rgb, 91, 33, 182), 0.12) 45%,
     transparent 74%
   );
   filter: blur(72px);
@@ -43,8 +43,8 @@
   right: -14%;
   background: radial-gradient(
     ellipse at center,
-    rgba(167, 139, 250, 0.2) 0%,
-    rgba(109, 40, 217, 0.11) 48%,
+    rgba(var(--accent-bright-rgb, 167, 139, 250), 0.2) 0%,
+    rgba(var(--accent-deep-rgb, 109, 40, 217), 0.11) 48%,
     transparent 76%
   );
   filter: blur(80px);
@@ -58,8 +58,8 @@
   left: 12%;
   background: radial-gradient(
     ellipse at center,
-    rgba(139, 92, 246, 0.18) 0%,
-    rgba(76, 29, 149, 0.09) 50%,
+    rgba(var(--accent-rgb, 139, 92, 246), 0.18) 0%,
+    rgba(var(--accent-deep-rgb, 76, 29, 149), 0.09) 50%,
     transparent 76%
   );
   filter: blur(84px);
@@ -69,8 +69,8 @@
 .ib-root[data-theme="light"] .ib-aurora-1 {
   background: radial-gradient(
     ellipse at center,
-    rgba(139, 92, 246, 0.16) 0%,
-    rgba(167, 139, 250, 0.08) 48%,
+    rgba(var(--accent-rgb, 139, 92, 246), 0.16) 0%,
+    rgba(var(--accent-bright-rgb, 167, 139, 250), 0.08) 48%,
     transparent 74%
   );
 }
@@ -78,8 +78,8 @@
 .ib-root[data-theme="light"] .ib-aurora-2 {
   background: radial-gradient(
     ellipse at center,
-    rgba(196, 181, 253, 0.24) 0%,
-    rgba(124, 58, 237, 0.08) 50%,
+    rgba(var(--accent-bright-rgb, 196, 181, 253), 0.22) 0%,
+    rgba(var(--accent-rgb, 124, 58, 237), 0.08) 50%,
     transparent 76%
   );
 }
@@ -87,8 +87,8 @@
 .ib-root[data-theme="light"] .ib-aurora-3 {
   background: radial-gradient(
     ellipse at center,
-    rgba(167, 139, 250, 0.18) 0%,
-    rgba(196, 181, 253, 0.08) 50%,
+    rgba(var(--accent-rgb, 167, 139, 250), 0.16) 0%,
+    rgba(var(--accent-bright-rgb, 196, 181, 253), 0.08) 50%,
     transparent 76%
   );
 }
@@ -161,9 +161,9 @@
   opacity: 0;
   background: radial-gradient(
     circle at center,
-    rgba(167, 139, 250, 0.075) 0%,
-    rgba(124, 58, 237, 0.038) 30%,
-    rgba(91, 33, 182, 0.012) 55%,
+    rgba(var(--accent-bright-rgb, 167, 139, 250), 0.075) 0%,
+    rgba(var(--accent-rgb, 124, 58, 237), 0.038) 30%,
+    rgba(var(--accent-deep-rgb, 91, 33, 182), 0.012) 55%,
     transparent 74%
   );
   mix-blend-mode: screen;
@@ -175,9 +175,9 @@
 .ib-root[data-theme="light"] .ib-mouse-glow {
   background: radial-gradient(
     circle at center,
-    rgba(124, 58, 237, 0.045) 0%,
-    rgba(139, 92, 246, 0.022) 32%,
-    rgba(167, 139, 250, 0.008) 56%,
+    rgba(var(--accent-rgb, 124, 58, 237), 0.045) 0%,
+    rgba(var(--accent-light-rgb, 139, 92, 246), 0.022) 32%,
+    rgba(var(--accent-bright-rgb, 167, 139, 250), 0.008) 56%,
     transparent 74%
   );
   mix-blend-mode: multiply;
